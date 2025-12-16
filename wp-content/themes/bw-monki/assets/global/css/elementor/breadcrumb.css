@@ -1,0 +1,14 @@
+.elbzotech-bread-crumb-global .item_breadcrumb_last_child, 
+.elbzotech-bread-crumb-global .bread-crumb-e:last-child{
+	color: var(--bzo-main-color);
+}
+.elbzotech-bread-crumb-global .elbzotech-bread-crumb-global__content a.bread-crumb-e,
+.elbzotech-bread-crumb-global .elbzotech-bread-crumb-global__content span.step-bread-crumb {
+	display: none;
+}
+.elbzotech-bread-crumb-global .elbzotech-bread-crumb-global__content a.bread-crumb-e:first-of-type,
+.elbzotech-bread-crumb-global .elbzotech-bread-crumb-global__content a.bread-crumb-e:last-of-type,
+.elbzotech-bread-crumb-global .elbzotech-bread-crumb-global__content span.step-bread-crumb:first-of-type,
+.elbzotech-bread-crumb-global .elbzotech-bread-crumb-global__content span.step-bread-crumb:nth-last-child(2) {
+	display: inline-block;
+}

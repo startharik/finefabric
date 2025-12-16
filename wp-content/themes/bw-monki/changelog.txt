@@ -1,0 +1,113 @@
+1.1 19/04/2024
+Updated:
+	- Home 4
+
+=========================
+
+1.2 26/04/2024
+Updated:
+	- Home 5
+
+=========================
+
+1.3 20/05/2024
+Updated:
+	- Home 6
+
+=========================
+
+1.4 15/06/2024
+Updated:
+	- Home 7
+	- Option shop ajax
+	- Option video product
+	- Option image down size
+	- Plugin BZOTech Core version 1.1
+Fix:
+	- Menu hover style
+
+=========================
+
+1.5 19/06/2024
+Updated:
+	- Home 8
+
+=========================
+
+1.6 26/06/2024
+Updated:
+	- Home 9
+
+=========================
+
+1.7 04/07/2024
+Updated:
+	- Home 10
+
+=========================
+
+1.8 09/07/2024
+Updated:
+	- Home 11
+
+=========================
+
+1.9 18/07/2024
+Updated:
+	- Improved CSS loading function 
+
+=========================
+
+1.10 23/07/2024
+Updated:
+	- Home 12
+
+=========================
+
+2.0 27/08/2024
+Updated:
+	- Updated outdated template files
+	- Improved Import Demo popup interface
+
+=========================
+
+2.0.1 16/09/2024
+Updated:
+	- Plugin BZOTech Core 1.2
+	- Plugin Bzotech Elementor 1.1
+	- Plugin Slider Revolution Version: 6.7.18
+Fix:
+	- Style error when updating elementor to version 3.24 or higher
+	- Fix importer: Add importing elementor site settings
+	- Fix Theme check 
+=========================
+
+2.0.2 22/10/2024
+Updated:
+	- Slider Revolution ver: 6.7.20: We have updated the Slider Revolution plugin. You can update it by deleting the current plugin and reinstalling it.
+	- bw-monki.pot: We have updated the data for the theme's language translation. There might be new translations added, and you can use the Loco Translate plugin to "Sync" them.
+Fix:
+	- Fix importer: update settings default
+	- Product sticky: The sliding effect of the product has become smoother.
+2.0.3 22/10/2024
+Fix:
+    - Disable woocommerce message contains outdated copies of some WooCommerce template files
+=========================
+2.0.4 26/12/2024
+Updated: 
+    - Plugin Bzotech Elementor 1.4
+    - plugin revslider 6.7.25
+Fix:
+    - Update the Swiper slider to version 8.4.5 for compatibility with Elementor version 3.26.3. 
+=========================
+2.0.5 16/08/2025
+Updated: 
+    - plugin revslider 6.7.35
+Fix:
+    - On Ajax security. 
+=========================
+2.0.6 03/10/2025
+Updated: 
+    - plugin revslider 6.7.38
+Fix:
+    - On Ajax security. Fix LFI vulnerability
